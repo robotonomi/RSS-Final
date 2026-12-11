@@ -4,24 +4,7 @@ _, we see the dreaded `Resource not accessible by integration` error. Example fr
 
 ." ]]></description></item><item>	<title>Add Carthage compatibility badge to the README</title>	<link>https://github.com/github/Archimedes/issues/38</link>	<description><![CDATA[Using  <a href="https://github.com/Carthage/Carthage/blob/7a0153cc164e301c46527f6e20c886728a0dc218/README.md#declare-your-compatibility">these instructions</a> 
 
-.<br/>" ]]></description></item><item>	<title>Update pnpm 12 documentation for two-document lockfile support on GitHub.com</title>	<link>https://github.com/github/docs/issues/47256</link>	<description><![CDATA[### Code of Conduct<br/><br/>- [x] I have read and agree to the GitHub Docs project's  <a href="https://github.com/github/docs/blob/main/.github/CODE_OF_CONDUCT.md">Code of Conduct</a> 
-
-<br/><br/>### What article on docs.github.com is affected?<br/><br/>-  <a href="https://docs.github.com/en/code-security/reference/supply-chain-security/supported-ecosystems-and-repositories#pnpm">Dependabot supported ecosystems and repositories — pnpm</a> 
-
-<br/>-  <a href="https://docs.github.com/en/code-security/reference/supply-chain-security/dependency-graph-supported-package-ecosystems">Dependency graph supported package ecosystems</a> 
-
-<br/><br/><br/>### What part(s)
- of the article would you like to see updated?<br/><br/>Both articles say that the dependency graph does not detect dependencies when `pnpm-lock.yaml` contains two YAML documents. The Dependabot article also says that alerts and security updates won't be created for those dependencies and that existing alerts may close.<br/><br/>On November 3, 2026, a GitHub maintainer  <a href="https://github.com/dependabot/dependabot-core/issues/15904#issuecomment-6605704055">confirmed that the parsing issue was fixed on GitHub.com</a> 
-
- and verified that both direct and transitive application dependencies are detected.<br/><br/>Please update both articles to reflect the fix on GitHub.com. It would also help to link to the  <a href="https://docs.github.com/en/code-security/reference/supply-chain-security/troubleshoot-dependabot/dependency-graph-errors#my-dependencies-dont-look-right-what-can-i-do">Refresh Dependabot alerts instructions</a> 
-
- for repositories whose dependency graphs still show the old results.<br/><br/>This request is about application dependencies in the last YAML document. It does not assume that packages in the first (toolchain/configuration)
- document are covered.<br/><br/>### Additional information<br/><br/>I verified this using the  <a href="https://github.com/MattIPv4/pnpm-12-dependency-graph">public reproduction repository</a> 
-
-. Its `pnpm-lock.yaml` contains two YAML documents, and GitHub's SBOM export lists both `is-odd@3.0.1` (direct)
- and `is-number@6.0.0` (transitive)
- from the second document.<br/><br/>Verification command:<br/><br/>    gh api repos/MattIPv4/pnpm-12-dependency-graph/dependency-graph/sbom \\<br/>      --jq '.sbom.packages[] | select(.name == \"is-odd\" or .name == \"is-number\")
- | [.name, .versionInfo] | @tsv'<br/><br/>If this has already been reported, please feel free to close this issue as a duplicate." ]]></description></item><item>	<title>Document that `pull_request` can upload SARIF without `security-events: write`</title>	<link>https://github.com/github/docs/issues/47120</link>	<description><![CDATA[### Code of Conduct<br/><br/>- [x] I have read and agree to the GitHub Docs project's  <a href="https://github.com/github/docs/blob/main/.github/CODE_OF_CONDUCT.md">Code of Conduct</a> 
+.<br/>" ]]></description></item><item>	<title>Document that `pull_request` can upload SARIF without `security-events: write`</title>	<link>https://github.com/github/docs/issues/47120</link>	<description><![CDATA[### Code of Conduct<br/><br/>- [x] I have read and agree to the GitHub Docs project's  <a href="https://github.com/github/docs/blob/main/.github/CODE_OF_CONDUCT.md">Code of Conduct</a> 
 
 <br/><br/>### What article on docs.github.com is affected?<br/><br/>https://docs.github.com/en/code-security/reference/code-scanning/workflow-configuration-options<br/><br/>### What part(s)
  of the article would you like to see updated?<br/><br/>> Who can use this feature?<br/>Users with write access if  <a href="https://docs.github.com/en/code-security/how-tos/find-and-fix-code-vulnerabilities/configure-code-scanning/configuring-advanced-setup-for-code-scanning">advanced setup</a> 
